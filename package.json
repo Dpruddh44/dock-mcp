@@ -1,0 +1,26 @@
+{
+  "name": "dockmcp",
+  "version": "1.0.0",
+  "description": "MCP server for molecular docking — fetch proteins, ligands, prep files, and run AutoDock Vina via LLM tool calls",
+  "type": "module",
+  "bin": {
+    "dockmcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "clean": "rimraf dist"
+  },
+  "keywords": ["mcp", "molecular-docking", "autodock-vina", "bioinformatics"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "typescript": "^5.8.3"
+  }
+}
